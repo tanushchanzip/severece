@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/*
+ * Reason: Expose Next.js Google Font CSS variables into Tailwind v4 utility classes
+ * (font-display, font-sans, font-mono) so every HUD readout and tournament title
+ * renders in our deliberate humanist-modernist pairing with tabular numerals.
+ */
+@theme inline {
+  --font-display: var(--font-display), Georgia, serif;
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, monospace;
+}
+
+/*
+ * Reason: Ensure full-viewport canvas lock and crisp tabular numerals across all
+ * numeric combat gauges without introducing scrollbars or gradient clutter.
+ */
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #0b0a0d;
+  color: #f2ece1;
+  overflow: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+

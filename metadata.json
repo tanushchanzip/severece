@@ -1,0 +1,6 @@
+{
+  "name": "SEVERANCE",
+  "description": "First-person levitating sword hack-and-slash tournament powered by Three.js and Rapier3D physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
